@@ -3,12 +3,14 @@ I'm Agata, I hold a Master's degree in Data Science and am currently completing 
 
 ## 🧠 Research Interests
 I'm interested in combining data science with neuroscience, with a particular focus on data from people with psychiatric disorders, especially schizophrenia. My research interests include:
-- Medical data analysis, especially brain MRI
 - Computational psychiatry and neuroscience
 - Neuroinformatics
-- Machine learning, deep learning, and statistical methods for neuroimaging
+- Medical image and signal analysis
+- Neurobiological heterogeneity of schizophrenia
 - Normative modeling of neuropsychiatric disorders
+- Machine learning, deep learning, and statistical methods for neuroimaging
 - Multimodal and multi-cohort data analysis
+- Neuroimaging data harmonization
 - Representation learning
 
 ## ✨ Selected Projects
