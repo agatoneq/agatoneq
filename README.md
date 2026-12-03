@@ -1,32 +1,28 @@
+I'm Agata, I hold a Master's degree in Data Science and am currently completing a second Master's degree in Biomedical Engineering, following a Bachelor's degree in Computer Science, all at the Silesian University of Technology, Poland.
 
-# ✨ About Me
+🧠 Research Interests
+I'm interested in combining data science with neuroscience, with a particular focus on data from people with psychiatric disorders, especially schizophrenia. My research interests include:
+- Medical data analysis, especially brain MRI
+- Computational psychiatry and neuroscience
+- Neuroinformatics
+- Machine learning, deep learning, and statistical methods for neuroimaging
+- Normative modeling of neuropsychiatric disorders
+- Multimodal and multi-cohort data analysis
+- Representation learning and foundation models
 
-🎓 I'm a master's student in Control, Electronic and Information Engineering with a specialization in Data Science at the Silesian University of Technology. <br><br>
-📊 I'm passionate about machine learning and data science, especially in image and signal processing.<br><br>
-💡 My long-term goal is to work in applied AI, with a particular focus on medicine, especially psychiatry and neuroscience.<br>
-
-## 🚀 Projects
-
-I love learning by doing. That's why I've explored many areas of computer science through diverse hands-on projects.  
-Even if I only touch a technology once, it makes it much easier to return to it later – and I'm always motivated to learn what’s currently needed.
-
-Some of the projects that matter most to me:
-- **EEG signal analysis** – deep learning platform for predicting schizophrenia from brainwave activity – [Github](https://github.com/agatoneq/Cerebri-Sense) *(app available, model excluded due to scientific publication in progress)*
-- **Medical image classification** – convolutional models for aortic arch calcification detection, where I was responsible for lung segmentation using U-Net and developing a custom algorithm for automatic window level (WL) adjustment for DICOM images – *(not public due to scientific paper)*
-
-## 📌 Highlights
-
-- 🏆 Rockwell Automation Scholarship - Distinction for the best students in STEM with the best idea for Master's thesis.
-- 🥈 2nd place – **Bit Festival Hackathon**, BEST Gliwice (Dec 2024)  
-- 🧠 Distinction for presentation – **National Conference of Young Scientists** (Nov 2024)  
-- 🎓 Member & Former Vice President – **Student Scientific Association "Data Science"**  
-  - Led workshops
-  - Managed social media
-  - Participated in 4 hackathons, 5 active conference presentations, machine learning events and team-based AI projects  
+## ✨ Selected Projects
+My GitHub reflects part of my journey in finding my own research direction. Here are some of the projects that matter most to me:
+- Structural MRI Analysis for Schizophrenia Classification – evaluation of neuroimaging foundation models, cross-cohort generalization, and the impact of data harmonization.
+- Deep Learning-Based EEG Analysis for Schizophrenia Detection - EEG classification with a focus on event-related potentials, including a web application for EEG analysis and model predictions ([Github](https://github.com/agatoneq/Cerebri-Sense)).
+- Spiking Neural Networks for EEG-Based Psychiatric Classification – exploring biologically inspired neural networks and different spike encoding strategies for schizophrenia classification.
+- EEG-Based Visual Stimulus Reconstruction – reconstruction of visual stimuli from EEG data using deep learning, conducted at the Psychiatric Control Systems Lab, Philipps University of Marburg, Germany.
+- Cross-Modality Generalization for Intracerebral Hemorrhage Detection – exploring CT-to-MRI model generalization and synthetic image generation at Medical Image Analysis Lab, FAU Erlangen-Nürnberg, Germany.
+- Aortic Arch Calcification Assessment from Chest X-ray Images – medical image preprocessing, deep learning, and explainable AI in collaboration with medical researchers.
+- Explainable AI for Diabetic Retinopathy Classification – deep learning-based classification of retinal fundus images and evaluation of explainability methods.
+- Training Strategies for Living Neuronal Networks – exploring computational approaches to training biological neuronal networks within the vFly Student Research Group.
 
 
 ## 📫 How to Connect with Me
-
 <p align="left">
     <a href="https://www.linkedin.com/in/agata-sobczyk-ds/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="37" height="25" alt="linkedin logo" />
@@ -38,14 +34,3 @@ Some of the projects that matter most to me:
     agatasobczyk4@gmail.com
   </a>
 </p>
-
-
-## 🛠️ Tools I Use Most Often
-
-<table> <tr> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/><br>Python</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40"/><br>C++</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40"/><br>C#</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/><br>React</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40"/><br>TensorFlow</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40"/><br>Pandas</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40"/><br>NumPy</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="40"/><br>Jupyter Notebook</td> </tr> </table>
-
-          
-## 💻 Other Tools I've Worked With
-
-<table> <tr> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40"/><br>Flask</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40"/><br>PostgreSQL</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/><br>MySQL</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/><br>Git</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40"/><br>Azure</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40"/><br>Kubernetes</td> </tr> <tr> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40"/><br>Anaconda</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40"/><br>VS Code</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40"/><br>Visual Studio</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" height="40"/><br>LaTeX</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="40"/><br>SQLAlchemy</td> <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40"/><br>Linux</td> </tr> </table>
-
