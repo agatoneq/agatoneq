@@ -1,6 +1,6 @@
 I'm Agata, I hold a Master's degree in Data Science and am currently completing a second Master's degree in Biomedical Engineering, following a Bachelor's degree in Computer Science, all at the Silesian University of Technology, Poland.
 
-🧠 Research Interests
+## 🧠 Research Interests
 I'm interested in combining data science with neuroscience, with a particular focus on data from people with psychiatric disorders, especially schizophrenia. My research interests include:
 - Medical data analysis, especially brain MRI
 - Computational psychiatry and neuroscience
