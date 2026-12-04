@@ -14,9 +14,9 @@ I'm interested in combining data science with neuroscience, with a particular fo
 - Representation learning
 
 ## ✨ Selected Projects
-My GitHub reflects part of my journey in finding my own research direction. Here are some of the projects that matter most to me:
+My GitHub reflects part of my journey in exploring different fields and discovering my own interests. Here are some of the projects that matter most to me:
 - **Structural MRI Analysis for Schizophrenia Classification** – evaluation of neuroimaging foundation models, cross-cohort generalization, and the impact of data harmonization.
-- **Deep Learning-Based EEG Analysis for Schizophrenia Detection** - EEG classification with a focus on event-related potentials, including a web application for EEG analysis and model predictions ([Github](https://github.com/agatoneq/Cerebri-Sense)).
+- **Deep Learning-Based EEG Analysis for Schizophrenia Detection** – EEG classification with a focus on event-related potentials, including a web application for EEG analysis and model predictions ([Github](https://github.com/agatoneq/Cerebri-Sense)).
 - **Spiking Neural Networks for EEG-Based Psychiatric Classification** – exploring biologically inspired neural networks and different spike encoding strategies for schizophrenia classification.
 - **EEG-Based Visual Stimulus Reconstruction** – reconstruction of visual stimuli from EEG data using deep learning, conducted at the Psychiatric Control Systems Lab, Philipps University of Marburg, Germany.
 - **Cross-Modality Generalization for Intracerebral Hemorrhage Detection** – exploring CT-to-MRI model generalization and synthetic image generation at Medical Image Analysis Lab, FAU Erlangen-Nürnberg, Germany.
