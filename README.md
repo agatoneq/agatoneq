@@ -22,7 +22,7 @@ My GitHub reflects part of my journey in finding my own research direction. Here
 - **Cross-Modality Generalization for Intracerebral Hemorrhage Detection** – exploring CT-to-MRI model generalization and synthetic image generation at Medical Image Analysis Lab, FAU Erlangen-Nürnberg, Germany.
 - **Aortic Arch Calcification Assessment from Chest X-ray Images** – medical image preprocessing, deep learning, and explainable AI in collaboration with medical researchers.
 - **Explainable AI for Diabetic Retinopathy Classification** – deep learning-based classification of retinal fundus images and evaluation of explainability methods.
-- **Training Strategies for Living Neuronal Networks** – exploring computational approaches to training biological neuronal networks within the vFly Student Research Group.
+- **Training Strategies for Living Neuronal Networks** – exploring computational approaches to training biological neuronal networks within.
 
 ## 📫 How to Connect with Me
 <p align="left">
